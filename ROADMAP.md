@@ -21,7 +21,7 @@ SAIF is developed as one integrated skill. The phases below are milestones in a 
 - [x] Define the PLAN → INSPECT → DESIGN → EXECUTE → VERIFY → REPORT workflow.
 - [x] Define task statuses and risk classification.
 - [x] Define evidence-based completion reporting.
-- [ ] Run all five baseline evaluation scenarios.
+- [ ] Run all five baseline evaluation scenarios. (Initial run: EVAL-05 VERIFIED; EVAL-01 and EVAL-03 BLOCKED; EVAL-02 and EVAL-04 NOT_STARTED. See EVALUATION.md.)
 - [ ] Record findings and remediate observed weaknesses.
 - [ ] Re-run affected scenarios and approve Phase 1 exit.
 
