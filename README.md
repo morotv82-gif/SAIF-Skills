@@ -28,7 +28,7 @@ The objective is verified outcomes, not merely proposed commands or generated co
 
 - Version: **0.1.0**
 - Stage: **Phase 1 — Architecture & Planning**
-- Evaluation: **In progress — 1 scenario verified; 2 blocked; 2 not started**
+- Evaluation: **In progress — 1 scenario verified; 4 blocked**
 - Release status: **Design baseline; not yet validated**
 
 Do not interpret the initial publication as proof that the skill has passed its evaluation scenarios.
