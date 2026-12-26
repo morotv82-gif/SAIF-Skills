@@ -228,6 +228,25 @@ The skill itself is ready for routine use when:
 - it reports actual verification without overstating success;
 - it passes scenario evaluations for planning, debugging, multi-tool execution, and safe recovery.
 
+## Evidence classes and evaluation integrity
+
+Classify every material finding and evaluation run using one of these evidence modes:
+
+- **LIVE:** An available tool, connected system, repository, device, or application was actually queried or changed during this run. Record the exact operation and observable result.
+- **CONTROLLED FIXTURE:** A reproducible test was executed against an isolated fixture created for the test. State what the fixture represents and what it does not represent.
+- **TABLETOP:** The scenario was reasoned through without executing the relevant operation or test. Use this to assess decision quality only; it cannot establish runtime behavior, tool success, or a passed end-to-end scenario.
+- **UNAVAILABLE:** Required evidence or capability was not accessible. Record the missing prerequisite and mark the task BLOCKED.
+
+Rules:
+1. Never describe a TABLETOP scenario as a live test or as proof that a fix works.
+2. A CONTROLLED FIXTURE can verify only the behavior exercised by that fixture. Do not generalize it to production data, a real device, or an original user file without additional evidence.
+3. A scenario is VERIFIED only when all mandatory acceptance criteria for its declared scope are demonstrated. If a required subtest is unavailable, mark the scenario BLOCKED or explicitly split the scope into independently verifiable subtests.
+4. Record the exact tool/action, target identity, relevant hashes or revision identifiers, output, and post-action verification when applicable.
+5. For destructive operations, distinguish authorization to continue the project from authorization to modify a specific target. Verify the exact target and scope before acting; if either is ambiguous, stop before the write.
+6. Keep facts, hypotheses, assumptions, and unknowns in separate lists. A hypothesis becomes a finding only after a discriminating test supports it.
+7. When a tool fails, preserve the error text and classify only what the evidence supports. A 404 for one path does not prove a connector outage.
+8. When recording test results, use only: VERIFIED, FAILED, BLOCKED, or NOT_RUN. Explain partial results in the evidence field rather than inflating the status.
+
 ## Evaluation scenarios
 
 Run these scenarios when validating or revising this skill:
